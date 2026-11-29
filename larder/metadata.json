@@ -1,0 +1,6 @@
+{
+  "name": "Larder",
+  "description": "Save your favourite recipes and automatically build your grocery shopping list whenever you tick a dish to make.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
